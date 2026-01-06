@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pranjal Hajare — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Pranjal Hajare</h1>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      <button id="navToggle" class="nav-toggle" aria-label="Open navigation">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <h2>Hello — I'm Pranjal Hajare</h2>
+        <p class="lead">Front-end developer building responsive, accessible web experiences using HTML, CSS and JavaScript.</p>
+        <a class="btn" href="#projects">See Projects</a>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About</h3>
+      <div class="about-grid">
+        <div>
+          <p>I build responsive websites using modern HTML, CSS and JavaScript. I enjoy turning ideas into accessible, performant user experiences.</p>
+          <p>My work covers front-end development with attention to usability and performance. See my resume for full details.</p>
+        </div>
+        <div class="about-details">
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:pranjalhajare1234@gmail.com">pranjalhajare1234@gmail.com</a></li>
+            <li><strong>Location:</strong> India</li>
+            <li><strong>Education:</strong> See resume (download below)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h3>Skills</h3>
+      <div class="skill-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS </div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Git</div>
+       
+      </div>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h3>Projects</h3>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-thumb">Project 1</div>
+          <h4>Project One</h4>
+          <p>Short description highlighting goals and tech used.</p>
+          <a class="link" href="#">View</a>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb">Project 2</div>
+          <h4>Project Two</h4>
+          <p>Short description highlighting goals and tech used.</p>
+          <a class="link" href="#">View</a>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb">Project 3</div>
+          <h4>Project Three</h4>
+          <p>Short description highlighting goals and tech used.</p>
+          <a class="link" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="certificates" class="container certificates">
+      <h3>Certificates</h3>
+      <div class="certificates-grid">
+        <article class="certificate-card">
+          <h4>C++</h4>
+          <p>Year: 2023</p>
+          <button class="btn view-cert">View Certificate</button>
+        </article>
+        <article class="certificate-card">
+          <h4>CSS</h4>
+          <p>Year: 2023</p>
+          <button class="btn view-cert">View Certificate</button>
+        </article>
+        <article class="certificate-card">
+          <h4>JAVA</h4>
+          <p>Year: 2023</p>
+          <button class="btn view-cert">View Certificate</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <form id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Pranjal Hajare — Built with HTML/CSS/JS</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

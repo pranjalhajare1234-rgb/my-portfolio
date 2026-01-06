@@ -1,0 +1,182 @@
+/* Reset & base + color variables */
+*{
+    box-sizing:border-box;margin:0;padding:0
+}
+html,body{
+    height:100%
+}
+:root{
+	--bg:#f7fbff;
+	--text:#0f172a;
+	--muted:#334155;
+	--header-bg:#0f172a;
+	--nav-link:#cfe7ff;
+	--hero-start:#e6f0ff;
+	--hero-end:#f7fbff;
+	--btn-bg:#0f172a;
+	--btn-text:#fff;
+	--card-bg:#ffffff;
+	--card-border:#e6eef8;
+	--thumb-bg:#e6f0ff;
+	--link:#2563eb;
+	--input-border:#cbd5e1;
+	--success:#065f46;
+	--footer:#94a3b8;
+}
+
+/* Dark theme overrides */
+[data-theme="dark"]{
+	--bg:#071029;
+	--text:#e6eef8;
+	--muted:#9aa8bf;
+	--header-bg:#071b2d;
+	--nav-link:#9ed0ff;
+	--hero-start:#09263b;
+	--hero-end:#071029;
+	--btn-bg:#1f6feb;
+	--btn-text:#fff;
+	--card-bg:#071a2a;
+	--card-border:#113047;
+	--thumb-bg:#0f3150;
+	--link:#63a3ff;
+	--input-border:#23445d;
+	--success:#10b981;
+	--footer:#6b7f95;
+}
+
+body{ 
+	font-family:"Times New Roman", Times, serif;line-height:1.5;color:var(--text);background:var(--bg)
+}
+.container{
+	max-width:1000px;margin:0 auto;padding:1rem
+}
+
+/* Header */
+.site-header{
+	background:var(--header-bg);color:var(--btn-text);position:sticky;top:0;z-index:40
+}
+.header-inner{
+	display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0
+}
+.logo{
+	font-size:1.1rem
+}
+.nav-toggle{
+	display:none;background:transparent;border:0;color:inherit;font-size:1.4rem
+}
+.theme-toggle{
+	background:transparent;border:0;color:inherit;font-size:1.2rem;margin-left:0.5rem
+}
+.main-nav a{
+	color:var(--nav-link);margin-left:1rem;text-decoration:none
+}
+
+/* Hero */
+.hero{
+	padding:4rem 0;background:linear-gradient(90deg,var(--hero-start) 0%,var(--hero-end) 100%)
+}
+.hero-content{
+	text-align:center
+}
+.hero h2{
+	font-size:2rem;margin-bottom:0.5rem
+}
+.lead{
+	color:var(--muted);margin-bottom:1rem
+}
+.btn{
+	display:inline-block;background:var(--btn-bg);color:var(--btn-text);padding:0.6rem 1rem;border-radius:6px;text-decoration:none
+}
+
+/* Sections */
+section{
+	padding:2rem 0
+}
+h3{
+	font-size:1.25rem;margin-bottom:1rem;color:var(--text)
+}
+
+.about-grid{
+	display:grid;grid-template-columns:1fr 320px;gap:1rem;align-items:start
+}
+.about-details ul{
+	list-style:none
+}
+
+.skill-list{
+	display:flex;flex-wrap:wrap;gap:0.5rem
+}
+.skill{
+	background:var(--card-bg);border:1px solid var(--card-border);padding:0.5rem 0.75rem;border-radius:6px
+}
+
+.projects-grid{
+	display:grid;grid-template-columns:repeat(3,1fr);gap:1rem
+}
+.project-card{
+	background:var(--card-bg);border-radius:8px;padding:1rem;border:1px solid var(--card-border)
+}
+.project-thumb{
+	height:120px;background:var(--thumb-bg);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--text);font-weight:600;margin-bottom:0.75rem
+}
+.link{
+	color:var(--link);text-decoration:none
+}
+
+/* Certificates */
+.certificates-grid{
+	display:grid;grid-template-columns:repeat(3,1fr);gap:1rem
+}
+.certificate-card{
+	background:var(--card-bg);border:1px solid var(--card-border);padding:1rem;border-radius:10px;display:flex;flex-direction:column;align-items:center;text-align:center
+}
+.certificate-card h4{
+	margin:0.25rem 0
+}
+.certificate-card p{
+	color:var(--muted);margin-bottom:0.5rem
+}
+.view-cert{
+	background:var(--btn-bg);color:var(--btn-text);border:0;padding:0.45rem 0.9rem;border-radius:6px;cursor:pointer
+}
+
+
+.contact form{
+	max-width:700px
+}
+.form-row{
+	display:flex;flex-direction:column;margin-bottom:0.75rem
+}
+label{
+	font-size:0.9rem;margin-bottom:0.25rem
+}
+input,textarea{
+	padding:0.6rem;border:1px solid var(--input-border);border-radius:6px;background:transparent;color:var(--text)
+}
+.form-msg{
+	margin-top:0.5rem;color:var(--success)
+}
+
+/* Footer */
+.site-footer{
+	padding:1rem 0;text-align:center;color:var(--footer);font-size:0.95rem
+}
+
+/* Responsive */
+@media (max-width:900px){
+	.projects-grid{grid-template-columns:repeat(2,1fr)}
+	.certificates-grid{grid-template-columns:repeat(2,1fr)}
+	.about-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+	.nav-toggle{display:block}
+	.main-nav{position:absolute;right:1rem;top:60px;background:var(--header-bg);padding:0.5rem;border-radius:6px;display:none;flex-direction:column}
+	.main-nav a{display:block;margin:0.25rem 0}
+	.projects-grid{grid-template-columns:1fr}
+	.certificates-grid{grid-template-columns:1fr}
+}
+
+.main-nav.open{
+	display:flex
+}
+
