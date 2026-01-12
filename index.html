@@ -11,8 +11,12 @@
   <header class="site-header">
     <div class="container header-inner">
       <h1 class="logo">Pranjal Hajare</h1>
-      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
-      <button id="navToggle" class="nav-toggle" aria-label="Open navigation">☰</button>
+      <div class="header-controls">
+        <input type="checkbox" id="themeToggle" class="theme-toggle-checkbox" aria-label="Toggle theme">
+        <label for="themeToggle" class="theme-toggle" aria-label="Toggle theme"></label>
+        <input type="checkbox" id="navToggle" class="nav-toggle-checkbox" aria-label="Toggle navigation">
+        <label for="navToggle" class="nav-toggle" aria-label="Open navigation">☰</label>
+      </div>
       <nav id="mainNav" class="main-nav">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -27,37 +31,58 @@
   <main>
     <section id="home" class="hero">
       <div class="container hero-content">
+        <div class="profile-image">
+          <img src="certificates/pranjal hajare.jpg" alt="Pranjal Hajare - Profile Picture" class="profile-pic">
+        </div>
         <h2>Hello — I'm Pranjal Hajare</h2>
-        <p class="lead">Front-end developer building responsive, accessible web experiences using HTML, CSS and JavaScript.</p>
+        <p class="lead">Front-end developer building accessible web experiences using HTML and CSS.</p>
         <a class="btn" href="#projects">See Projects</a>
       </div>
     </section>
 
     <section id="about" class="container about">
       <h3>About</h3>
-      <div class="about-grid">
-        <div>
-          <p>I build responsive websites using modern HTML, CSS and JavaScript. I enjoy turning ideas into accessible, performant user experiences.</p>
-          <p>My work covers front-end development with attention to usability and performance. See my resume for full details.</p>
-        </div>
-        <div class="about-details">
-          <ul>
-            <li><strong>Email:</strong> <a href="mailto:pranjalhajare1234@gmail.com">pranjalhajare1234@gmail.com</a></li>
-            <li><strong>Location:</strong> India</li>
-            <li><strong>Education:</strong> See resume (download below)</li>
-          </ul>
-        </div>
+      <div class="about-content">
+        <p>I am a Frontend Developer with a strong foundation in HTML and CSS.</p>
+        <p>I focus on creating responsive, accessible, and clean user interfaces. I am actively looking for opportunities to learn, grow, and contribute to real-world projects.</p>
+        <p>My work covers front-end development with attention to usability and performance. See my resume for full details.</p>
+        <a href="certificates/pranjal hajare resume....pdf" class="btn">View Resume</a>
+      </div>
+      <div class="education">
+        <h4>Education</h4>
+        <ul>
+          <li>
+            <h5>Bachelor of Computer Engineering (Pursuing)</h5>
+            <p>Suryodaya College of Engineering & Technology, Nagpur</p>
+            <span>2025-26 – Present</span>
+          </li>
+          <li>
+            <h5>Diploma in Computer Engineering</h5>
+            <p>Government Polytechnic, Jintur</p>
+            <span>2022 – 2025</span>
+          </li>
+        </ul>
       </div>
     </section>
-
     <section id="skills" class="container skills">
       <h3>Skills</h3>
       <div class="skill-list">
-        <div class="skill">HTML</div>
-        <div class="skill">CSS </div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">Git</div>
-       
+        <div class="skill-category">
+          <h4>Frontend:</h4>
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+        </div>
+        <div class="skill-category">
+          <h4>Tools:</h4>
+          <div class="skill">GitHub</div>
+          <div class="skill">VS Code</div>
+        </div>
+        <div class="skill-category">
+          <h4>Basics:</h4>
+          <div class="skill">C</div>
+          <div class="skill">C++</div>
+        </div>
       </div>
     </section>
 
@@ -85,52 +110,65 @@
       </div>
     </section>
 
-    <section id="certificates" class="container certificates">
-      <h3>Certificates</h3>
-      <div class="certificates-grid">
-        <article class="certificate-card">
-          <h4>C++</h4>
-          <p>Year: 2023</p>
-          <button class="btn view-cert">View Certificate</button>
-        </article>
-        <article class="certificate-card">
-          <h4>CSS</h4>
-          <p>Year: 2023</p>
-          <button class="btn view-cert">View Certificate</button>
-        </article>
-        <article class="certificate-card">
-          <h4>JAVA</h4>
-          <p>Year: 2023</p>
-          <button class="btn view-cert">View Certificate</button>
-        </article>
-      </div>
-    </section>
+    
+
+<section id="certificates" class="container certificates">
+  <h3>Certificates</h3>
+
+  <div class="certificates-grid">
+    <article class="certificate-card">
+      <h4>C++</h4>
+      <p>Year: 2024-25</p>
+      <a class="thumb" href="certificates/cpp%20.png" target="_blank" rel="noopener">
+        <img src="certificates/cpp%20.png" alt="C++ Certificate">
+      </a>
+      <a class="btn" href="certificates/cpp%20.png" target="_blank" rel="noopener">View Certificate</a>
+    </article>
+
+    <article class="certificate-card">
+      <h4>Java</h4>
+      <p>Year: 2024-25</p>
+      <a class="thumb" href="certificates/java%20lng.png" target="_blank" rel="noopener">
+        <img src="certificates/java%20lng.png" alt="Java Certificate">
+      </a>
+      <a class="btn" href="certificates/java%20lng.png" target="_blank" rel="noopener">View Certificate</a>
+    </article>
+
+    <article class="certificate-card">
+      <h4>JavaScript</h4>
+      <p>Year: 2025</p>
+      <a class="thumb" href="certificates/javascript%20certificate.png" target="_blank" rel="noopener">
+        <img src="certificates/javascript%20certificate.png" alt="JavaScript Certificate">
+      </a>
+      <a class="btn" href="certificates/javascript%20certificate.png" target="_blank" rel="noopener">View Certificate</a>
+    </article>
+
+    <article class="certificate-card">
+      <h4>Python</h4>
+      <p>Year: 2025</p>
+      <a class="thumb" href="certificates/python%20lng.png" target="_blank" rel="noopener">
+        <img src="certificates/python%20lng.png" alt="Python Certificate">
+      </a>
+      <a class="btn" href="certificates/python%20lng.png" target="_blank" rel="noopener">View Certificate</a>
+    </article>
+  </div>
+</section>
+    
 
     <section id="contact" class="container contact">
       <h3>Contact</h3>
-      <form id="contactForm">
-        <div class="form-row">
-          <label for="name">Name</label>
-          <input id="name" name="name" required>
-        </div>
-        <div class="form-row">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required>
-        </div>
-        <div class="form-row">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-        </div>
-        <button class="btn" type="submit">Send</button>
-        <p id="formMsg" class="form-msg" aria-live="polite"></p>
-      </form>
+      <p>Feel free to reach out to me via email or phone.</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:pranjalhajare1234@gmail.com">pranjalhajare1234@gmail.com</a></li>
+        <li><strong>Phone:</strong> +91 9370729079</li>
+        <li><strong>Location:</strong> India</li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">© 2025 Pranjal Hajare — Built with HTML/CSS/JS</div>
+    <div class="container">© 2025 Pranjal Hajare — Built with HTML/CSS</div>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
